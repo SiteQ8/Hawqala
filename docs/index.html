@@ -2,300 +2,323 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
-<meta name="description" content="الحوقلة — لا حول ولا قوة إلا بالله — كنز من كنوز الجنة | Hawqala — There is no power nor strength except with Allah">
-<meta name="theme-color" content="#0c1a2a">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>الحوقلة | Hawqala</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤲</text></svg>">
-<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<meta name="description" content="معنى الحوقلة وما ورد فيها من الأحاديث ومواطن قولها بالعربية والإنجليزية، ومعها عداد للتسبيح.">
+<meta name="theme-color" content="#0f3d3a">
+<link rel="icon" type="image/svg+xml" href="about/mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Crimson+Pro:wght@400;600&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{
---bg:#0c1a2a;--bg2:#0f2035;--bg3:#132840;--surface:#162d48;
---gold:#c9a84c;--gold2:#e8c96a;--gold3:#a8872e;--gold-dim:#c9a84c10;
---text:#d4c5a0;--text2:#9a8d72;--text3:#6b5f47;
---border:#1e3a5a;--font-ar:'Amiri',serif;--font-ar2:'Noto Naskh Arabic',serif;
---font-quran:'Amiri Quran',serif;--font-en:'Crimson Pro',serif;
+@font-face { font-family: 'Alexandria'; font-weight: 400; font-display: swap; src: url('about/fonts/alexandria-arabic-400.woff2') format('woff2'); unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; }
+@font-face { font-family: 'Alexandria'; font-weight: 600; font-display: swap; src: url('about/fonts/alexandria-arabic-600.woff2') format('woff2'); unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; }
+@font-face { font-family: 'Alexandria'; font-weight: 400; font-display: swap; src: url('about/fonts/alexandria-latin-400.woff2') format('woff2'); unicode-range: U+0000-00FF, U+2000-206F, U+20AC; }
+@font-face { font-family: 'Alexandria'; font-weight: 600; font-display: swap; src: url('about/fonts/alexandria-latin-600.woff2') format('woff2'); unicode-range: U+0000-00FF, U+2000-206F, U+20AC; }
+:root {
+  --night: #0f3d3a; --deep: #0b302e; --raised: #174c48; --line: #2b5b56; --edge: #5b8a83;
+  --ink: #f5efe0; --soft: #bcd0c9; --gold: #f0c35b; --on-gold: #0b302e;
+  --ui: 'Alexandria', system-ui, sans-serif; --quran: 'Amiri Quran', 'Amiri', serif; --naskh: 'Amiri', serif; --latin: 'Crimson Pro', Georgia, serif;
+  --margin: clamp(18px, 4vw, 40px);
 }
-html{scroll-behavior:smooth;font-size:16px}
-body{font-family:var(--font-ar2);background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; color-scheme: dark; background: var(--night); }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+html, body { overflow-x: clip; }
+body { margin: 0; background: var(--night); color: var(--ink); font: 400 1.0625rem/1.95 var(--ui); }
+h1, h2, h3, p, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+button { font: inherit; color: inherit; cursor: pointer; }
+a { color: var(--gold); text-decoration-thickness: 1px; text-underline-offset: .3em; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.wrap { width: min(1120px, 100% - 2 * var(--margin)); margin-inline: auto; }
 
-/* Islamic geometric background pattern */
-body::before{content:'';position:fixed;inset:0;
-background:
-  radial-gradient(ellipse at 50% 0%,#c9a84c06 0%,transparent 50%),
-  radial-gradient(ellipse at 50% 100%,#c9a84c04 0%,transparent 40%);
-pointer-events:none;z-index:0}
+.top { background: var(--deep); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 32px; min-height: 76px; }
+.brand { display: inline-flex; align-items: center; gap: 12px; color: var(--ink); font-weight: 600; line-height: 1.3; text-decoration: none; }
+.brand img { display: block; width: 44px; height: 44px; border-radius: 10px; outline: 1px solid var(--line); }
+.links, .tools { display: flex; align-items: center; gap: 28px; }
+.links a, .tools a, .tools button { display: inline-flex; align-items: center; min-height: 44px; padding: 0; border: 0; background: none; color: var(--soft); font-size: .9375rem; text-decoration: none; white-space: nowrap; }
 
-/* Geometric pattern overlay */
-.geo-pattern{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:0.03;
-background-image:
-  repeating-linear-gradient(0deg,#c9a84c 0px,transparent 1px,transparent 60px),
-  repeating-linear-gradient(60deg,#c9a84c 0px,transparent 1px,transparent 60px),
-  repeating-linear-gradient(120deg,#c9a84c 0px,transparent 1px,transparent 60px)}
+/* the first screen: the phrase, and the counter beside it */
+.first { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 40px 72px; align-items: center; min-height: min(720px, 100svh - 78px); padding-block: 48px; }
+.basmala { font-family: var(--quran); font-size: 1.375rem; line-height: 2.1; color: var(--soft); }
+h1 { margin-top: 12px; font-family: var(--quran); font-weight: 400; font-size: clamp(2.25rem, 1.3rem + 4.1vw, 4.125rem); line-height: 2; color: var(--gold); text-wrap: balance; }
+.meaning-line { margin-top: 20px; font-family: var(--latin); font-size: 1.3125rem; line-height: 1.5; text-align: right; }
+.latin { margin-top: 4px; font-family: var(--latin); font-size: 1.125rem; line-height: 1.5; color: var(--soft); text-align: right; }
 
-/* Nav */
-.nav{position:fixed;bottom:0;left:0;right:0;background:var(--bg2);border-top:1px solid var(--border);display:flex;justify-content:center;gap:0;z-index:100;padding:6px 0;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
-.nav-item{flex:1;max-width:90px;text-align:center;padding:6px 4px;cursor:pointer;transition:all .2s;border-radius:8px;margin:0 2px}
-.nav-item:hover,.nav-item.active{background:var(--gold-dim)}
-.nav-item.active .nav-icon{color:var(--gold)}
-.nav-item.active .nav-label{color:var(--gold)}
-.nav-icon{font-size:1.3rem;display:block;margin-bottom:2px}
-.nav-label{font-size:0.6rem;color:var(--text3);display:block;font-family:var(--font-ar2)}
+.counter { display: grid; justify-items: center; gap: 24px; text-align: center; }
+.press { position: relative; display: grid; place-content: center; gap: 0; width: 248px; height: 248px; padding: 0; border: 0; border-radius: 50%; background: var(--raised); touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.press svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); fill: none; stroke-width: 6; }
+.press .track { stroke: var(--line); }
+.press .run { stroke: var(--gold); stroke-linecap: round; stroke-dasharray: 100; stroke-dashoffset: 100; }
+.press b { font-weight: 600; font-size: 4rem; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.press span { color: var(--soft); font-size: .9375rem; }
+.press:active { background: var(--deep); }
+.targets { display: flex; align-items: center; gap: 6px; }
+.targets p { margin-inline-end: 10px; color: var(--soft); font-size: .9375rem; }
+.targets button { min-width: 52px; min-height: 44px; padding: 4px 10px; border: 1px solid var(--edge); border-radius: 6px; background: none; font-size: .9375rem; line-height: 1.2; }
+.targets button[aria-pressed='true'] { border-color: var(--gold); background: var(--gold); color: var(--on-gold); font-weight: 600; }
+.sum { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0 24px; color: var(--soft); font-size: .9375rem; }
+.sum b { color: var(--ink); font-weight: 600; }
+.sum button { min-height: 44px; padding: 0; border: 0; background: none; color: var(--gold); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .3em; }
+.reached { min-height: 1.9em; margin-top: -16px; color: var(--gold); font-weight: 600; }
 
-/* Sections */
-.section{display:none;position:relative;z-index:1;padding:20px 16px 100px;max-width:600px;margin:0 auto}
-.section.active{display:block}
+/* Arabic beside English, as in a book of two languages */
+.part { padding-block: 56px 24px; }
+.part:nth-of-type(odd) { background: var(--deep); }
+.pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px 72px; padding-block: 24px; border-top: 1px solid var(--line); }
+.heads { padding-block: 0 20px; border-top: 0; align-items: baseline; }
+h2 { font-weight: 600; font-size: clamp(1.5rem, 1.2rem + 1.3vw, 2.125rem); line-height: 1.5; }
+.heads p { font-family: var(--latin); font-weight: 600; font-size: 1.5rem; line-height: 1.4; color: var(--soft); }
+h3 { font-weight: 600; font-size: 1.125rem; line-height: 1.6; }
+[lang='en'] h3 { font-family: var(--latin); font-size: 1.3125rem; line-height: 1.4; }
+.pair div > p + p { margin-top: 12px; }
+.en { font-family: var(--latin); font-size: 1.1875rem; line-height: 1.6; color: var(--soft); }
+.hadith { font-family: var(--naskh); font-size: 1.4375rem; line-height: 2.1; }
+.src { color: var(--gold); font-size: .9375rem; line-height: 1.7; }
+[lang='en'] .src { font-family: var(--latin); font-size: 1.0625rem; }
+#when .pair { padding-block: 14px; }
 
-/* ═══ HOME ═══ */
-.hero{text-align:center;padding:40px 0 20px}
-.bismillah{font-family:var(--font-quran);font-size:1.6rem;color:var(--gold3);margin-bottom:24px;opacity:0.7}
-.hawqala-main{font-family:var(--font-quran);font-size:2.6rem;color:var(--gold);line-height:1.8;margin-bottom:8px;text-shadow:0 0 40px #c9a84c15;letter-spacing:1px}
-@media(min-width:400px){.hawqala-main{font-size:3.2rem}}
-.hawqala-latin{font-family:var(--font-en);font-size:1rem;color:var(--text2);font-style:italic;margin-bottom:6px;direction:ltr}
-.hawqala-en{font-family:var(--font-en);font-size:0.92rem;color:var(--text3);direction:ltr;margin-bottom:24px}
-.divider{width:80px;height:1px;background:linear-gradient(90deg,transparent,var(--gold3),transparent);margin:20px auto}
-.meaning-card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:24px 20px;margin:16px 0;text-align:right}
-.meaning-card h3{font-family:var(--font-ar);font-size:1.1rem;color:var(--gold);margin-bottom:10px}
-.meaning-card p{font-size:0.92rem;line-height:2;color:var(--text)}
-.meaning-card .en{font-family:var(--font-en);direction:ltr;text-align:left;color:var(--text2);font-size:0.88rem;line-height:1.7;margin-top:12px;padding-top:12px;border-top:1px solid var(--border)}
+.foot { padding-block: 32px; background: var(--deep); border-top: 1px solid var(--line); }
+.foot .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 32px; color: var(--soft); font-size: .9375rem; }
+.foot a { display: inline-flex; align-items: center; min-height: 44px; }
 
-/* ═══ HADITH ═══ */
-.hadith-card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px;margin-bottom:14px;position:relative;overflow:hidden}
-.hadith-card::before{content:'❝';position:absolute;top:-5px;right:10px;font-size:3rem;color:var(--gold);opacity:0.08;font-family:serif}
-.hadith-ar{font-family:var(--font-ar);font-size:1.05rem;line-height:2.1;color:var(--text);margin-bottom:10px}
-.hadith-en{font-family:var(--font-en);font-size:0.85rem;line-height:1.7;color:var(--text2);direction:ltr;text-align:left;margin-bottom:10px}
-.hadith-source{font-family:var(--font-ar2);font-size:0.72rem;color:var(--gold3);display:flex;justify-content:space-between;align-items:center;padding-top:10px;border-top:1px solid var(--border)}
-.hadith-source .en-src{font-family:var(--font-en);direction:ltr}
-.section-header{text-align:center;padding:32px 0 20px}
-.section-header h2{font-family:var(--font-ar);font-size:1.5rem;color:var(--gold);margin-bottom:4px}
-.section-header p{font-size:0.82rem;color:var(--text3);font-family:var(--font-en);direction:ltr}
-
-/* ═══ VIRTUES ═══ */
-.virtue{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px;margin-bottom:10px;display:flex;gap:14px;align-items:start}
-.virtue-num{width:32px;height:32px;border-radius:50%;background:var(--gold-dim);border:1px solid #c9a84c25;display:flex;align-items:center;justify-content:center;font-family:var(--font-en);font-size:0.78rem;font-weight:600;color:var(--gold);flex-shrink:0}
-.virtue-text{flex:1}
-.virtue-text h4{font-family:var(--font-ar);font-size:0.95rem;color:var(--gold2);margin-bottom:4px}
-.virtue-text p{font-size:0.85rem;line-height:1.8;color:var(--text)}
-.virtue-text .en{font-family:var(--font-en);direction:ltr;text-align:left;color:var(--text2);font-size:0.82rem;line-height:1.6;margin-top:6px}
-
-/* ═══ OCCASIONS ═══ */
-.occasion{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 18px;margin-bottom:8px}
-.occasion-ar{font-family:var(--font-ar2);font-size:0.92rem;color:var(--text);margin-bottom:4px}
-.occasion-en{font-family:var(--font-en);font-size:0.82rem;color:var(--text2);direction:ltr;text-align:left}
-
-/* ═══ TASBEEH ═══ */
-.tasbeeh-wrap{text-align:center;padding:40px 0 20px}
-.tasbeeh-phrase{font-family:var(--font-quran);font-size:2rem;color:var(--gold);margin-bottom:24px;line-height:1.8}
-.tasbeeh-counter{font-family:var(--font-en);font-size:5rem;font-weight:700;color:var(--gold);margin:16px 0;text-shadow:0 0 30px #c9a84c20;transition:transform .1s}
-.tasbeeh-counter.pulse{transform:scale(1.08)}
-.tasbeeh-target{font-size:0.78rem;color:var(--text3);margin-bottom:24px;font-family:var(--font-en);direction:ltr}
-.tasbeeh-btn{width:160px;height:160px;border-radius:50%;border:3px solid var(--gold);background:linear-gradient(135deg,var(--surface),var(--bg3));color:var(--gold);font-family:var(--font-ar);font-size:1.3rem;cursor:pointer;transition:all .15s;box-shadow:0 0 30px #c9a84c10,inset 0 0 20px #c9a84c08;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
-.tasbeeh-btn:active{transform:scale(0.95);box-shadow:0 0 50px #c9a84c20,inset 0 0 30px #c9a84c15}
-.tasbeeh-actions{display:flex;gap:10px;justify-content:center;margin-top:24px}
-.tasbeeh-act{padding:10px 20px;border-radius:10px;border:1px solid var(--border);background:var(--surface);color:var(--text2);font-family:var(--font-ar2);font-size:0.8rem;cursor:pointer;transition:all .15s}
-.tasbeeh-act:hover{border-color:var(--gold);color:var(--gold)}
-.tasbeeh-total{margin-top:20px;font-size:0.75rem;color:var(--text3)}
-.tasbeeh-total span{color:var(--gold);font-weight:600}
-
-/* Vibes */
-.glow-text{animation:glow 3s ease-in-out infinite alternate}
-@keyframes glow{from{text-shadow:0 0 20px #c9a84c10}to{text-shadow:0 0 40px #c9a84c20}}
-
-/* Responsive */
-@media(max-width:380px){
-.hawqala-main{font-size:2.2rem}
-.tasbeeh-btn{width:140px;height:140px;font-size:1.1rem}
-.tasbeeh-counter{font-size:4rem}
+@media (hover: hover) and (pointer: fine) { .links a:hover, .tools a:hover, .tools button:hover { color: var(--gold); } .targets button:hover { border-color: var(--gold); } }
+@media (max-width: 900px) {
+  .first { grid-template-columns: minmax(0, 1fr); gap: 32px; min-height: 0; padding-block: 28px 44px; text-align: center; }
+  .meaning-line, .latin { text-align: center; }
+  h1 { margin-top: 4px; line-height: 1.9; }
+}
+@media (max-width: 720px) {
+  body { font-size: 1rem; }
+  .top .wrap { min-height: 64px; padding-block: 6px; }
+  .brand img { width: 38px; height: 38px; }
+  .links { order: 3; width: 100%; justify-content: space-between; gap: 12px; border-top: 1px solid var(--line); }
+  .tools { gap: 20px; }
+  .press { width: 208px; height: 208px; }
+  .press b { font-size: 3.375rem; }
+  .part { padding-block: 40px 12px; }
+  .pair { grid-template-columns: minmax(0, 1fr); }
+  .heads { gap: 0; }
+  .hadith { font-size: 1.3125rem; }
 }
 </style>
+<meta property="og:image" content="https://siteq8.github.io/Hawqala/about/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="about/guide.css">
 </head>
 <body>
-<div class="geo-pattern"></div>
-
-<!-- ═══ HOME ═══ -->
-<div class="section active" id="sec-home">
-    <div class="hero">
-        <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
-        <div class="hawqala-main glow-text">لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ</div>
-        <div class="hawqala-latin">Lā ḥawla wa lā quwwata illā billāh</div>
-        <div class="hawqala-en">There is no power nor strength except with Allah</div>
-        <div class="divider"></div>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="about/mark.svg" width="44" height="44" alt=""><span>الحوقلة</span></a>
+    <nav class="links" aria-label="أقسام الصفحة">
+      <a href="#meaning">المعنى</a>
+      <a href="#hadith">الأحاديث</a>
+      <a href="#virtues">الفضائل</a>
+      <a href="#when">متى تقال</a>
+    </nav>
+    <div class="tools">
+      <a class="sq-l" href="about/"><span data-l="ar" lang="ar">عن الصفحة</span><span data-l="en" lang="en">About</span></a>
+      <button type="button" class="sq-l" data-tour><span data-l="ar" lang="ar">جولة</span><span data-l="en" lang="en">Tour</span></button>
     </div>
+  </div>
+</header>
 
-    <div class="meaning-card">
-        <h3>معنى الحوقلة</h3>
-        <p>الحوقلة هي اختصار لعبارة «لا حول ولا قوة إلا بالله العلي العظيم». وهي كلمة استسلام وتفويض كامل لله تعالى، يُعلن بها العبد عجزه عن تحويل حاله من حال إلى حال، أو القيام بأي أمر إلا بمعونة الله وتوفيقه. هي إقرار بأن الحول — أي التحوّل والتغيير — والقوة على ذلك كله بيد الله وحده.</p>
-        <div class="en">Al-Hawqala is the abbreviated form of "Lā ḥawla wa lā quwwata illā billāhil-ʿAliyyil-ʿAẓīm" (There is no power nor strength except with Allah, the Most High, the Most Great). It is a declaration of complete surrender and trust in Allah — an acknowledgment that one has no ability to change any condition or accomplish anything except through Allah's aid and guidance. It affirms that all transformation and strength belong solely to Allah.</div>
+<main>
+  <section class="first wrap">
+    <div id="phrase">
+      <p class="basmala">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+      <h1>لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ</h1>
+      <p class="meaning-line" lang="en" dir="ltr">There is no power nor strength except with Allah</p>
+      <p class="latin" lang="ar-Latn" dir="ltr">Lā ḥawla wa lā quwwata illā billāh</p>
     </div>
-
-    <div class="meaning-card">
-        <h3>كنز من كنوز الجنة</h3>
-        <p>وصفها النبي ﷺ بأنها كنز من كنوز الجنة. والكنز هو المال المدّخر النفيس الذي يحرص عليه صاحبه، فكيف بكنز في الجنة؟ إنها كلمة خفيفة على اللسان، عظيمة في الميزان، تفتح للعبد أبواب الرزق والفرج والسكينة.</p>
-        <div class="en">The Prophet ﷺ described it as "a treasure from the treasures of Paradise." A treasure (kanz) is a precious, carefully guarded store of wealth — so what of a treasure in Paradise itself? It is a phrase light on the tongue yet immensely heavy on the scales of good deeds, opening doors to provision, relief, and inner tranquility for the servant of Allah.</div>
+    <div class="counter">
+      <button type="button" class="press" id="tasbeeh-btn">
+        <svg viewBox="0 0 200 200" aria-hidden="true"><circle class="track" cx="100" cy="100" r="94"/><circle class="run" id="ring" cx="100" cy="100" r="94" pathLength="100"/></svg>
+        <b id="counter">0</b><span>اضغط للتسبيح</span>
+      </button>
+      <p class="reached" id="reached" role="status"></p>
+      <div class="targets" id="targets" role="group" aria-label="هدف العد">
+        <p>الهدف</p>
+        <button type="button" data-target="33" aria-pressed="true">33</button>
+        <button type="button" data-target="100" aria-pressed="false">100</button>
+        <button type="button" data-target="500" aria-pressed="false">500</button>
+        <button type="button" data-target="1000" aria-pressed="false">1000</button>
+      </div>
+      <p class="sum"><span>المجموع منذ فتحت الصفحة: <b id="grand-total">0</b></span> <button type="button" id="reset-btn">ابدأ من الصفر</button></p>
     </div>
+  </section>
 
-    <div style="text-align:center;padding:20px 0 30px;font-size:0.62rem;color:var(--text3)">
-        <a href="https://github.com/SiteQ8/Hawqala" style="color:var(--gold3);text-decoration:none">GitHub</a> — Ali AlEnezi (<a href="https://github.com/SiteQ8" style="color:var(--gold3);text-decoration:none">@SiteQ8</a>)
+  <section class="part" id="meaning"><div class="wrap">
+    <div class="pair heads"><h2>معنى الحوقلة</h2><p lang="en" dir="ltr">What it means</p></div>
+    <div class="pair">
+      <div>
+        <p>الحوقلة اسم لقول المسلم «لا حول ولا قوة إلا بالله العلي العظيم»، يفوض به أمره كله إلى الله، ويقر بأنه لا ينتقل من حال إلى حال ولا يقوى على أمر إلا بعون الله وتوفيقه.</p>
+        <p>فالحول هو التحول من حال إلى حال، والقوة هي القدرة عليه، وكلاهما بيد الله وحده.</p>
+      </div>
+      <div lang="en" dir="ltr">
+        <p class="en">Hawqala is the name for saying “Lā ḥawla wa lā quwwata illā billāhil-‘Aliyyil-‘Aẓīm”: there is no power nor strength except with Allah, the Most High, the Most Great. Whoever says it leaves the whole matter to Allah, and admits that nothing changes and nothing is done without His help.</p>
+        <p class="en">Ḥawl is the turning from one state to another, and quwwa is the strength to do it. Both belong to Allah alone.</p>
+      </div>
     </div>
-</div>
-
-<!-- ═══ HADITH ═══ -->
-<div class="section" id="sec-hadith">
-    <div class="section-header">
-        <h2>الأحاديث والآثار</h2>
-        <p>Prophetic Traditions and Narrations</p>
+    <div class="pair">
+      <p>ووصفها النبي ﷺ بأنها كنز من كنوز الجنة، والكنز مال نفيس يدخره صاحبه ويحرص عليه، وهي مع ذلك كلمة خفيفة على اللسان.</p>
+      <p class="en" lang="en" dir="ltr">The Prophet ﷺ described it as a treasure from the treasures of Paradise. A treasure is a precious thing its owner stores and guards, and yet this one is a phrase light on the tongue.</p>
     </div>
+  </div></section>
 
-    <div class="hadith-card">
-        <div class="hadith-ar">عن أبي موسى الأشعري رضي الله عنه قال: قال لي رسول الله ﷺ: «ألا أدلُّك على كنز من كنوز الجنة؟» فقلتُ: بلى يا رسول الله. قال: «لا حول ولا قوة إلا بالله»</div>
-        <div class="hadith-en">Abu Musa al-Ash'ari (may Allah be pleased with him) reported: The Messenger of Allah ﷺ said to me: "Shall I not guide you to a treasure from the treasures of Paradise?" I said: "Yes, O Messenger of Allah." He said: "Lā ḥawla wa lā quwwata illā billāh."</div>
-        <div class="hadith-source"><span>متفق عليه</span><span class="en-src">Sahih al-Bukhari 4205, Sahih Muslim 2704</span></div>
-    </div>
+  <section class="part" id="hadith"><div class="wrap">
+    <div class="pair heads"><h2>ما ورد فيها من الأحاديث</h2><p lang="en" dir="ltr">What has been narrated about it</p></div>
+    <article class="pair">
+      <div><p class="hadith" lang="ar">عن أبي موسى الأشعري رضي الله عنه قال: قال لي رسول الله ﷺ: «ألا أدلُّك على كنز من كنوز الجنة؟» فقلتُ: بلى يا رسول الله. قال: «لا حول ولا قوة إلا بالله»</p><p class="src">متفق عليه</p></div>
+      <div lang="en" dir="ltr"><p class="en">Abu Musa al-Ash‘ari (may Allah be pleased with him) reported: The Messenger of Allah ﷺ said to me: “Shall I not guide you to a treasure from the treasures of Paradise?” I said: “Yes, O Messenger of Allah.” He said: “Lā ḥawla wa lā quwwata illā billāh.”</p><p class="src">Sahih al-Bukhari 4205, Sahih Muslim 2704</p></div>
+    </article>
+    <article class="pair">
+      <div><p class="hadith" lang="ar">عن أبي هريرة رضي الله عنه قال: قال رسول الله ﷺ: «ما قال عبد: لا حول ولا قوة إلا بالله إلا كان دواءً من تسعة وتسعين داء، أيسرها الهمّ»</p><p class="src">رواه الحاكم في المستدرك</p></div>
+      <div lang="en" dir="ltr"><p class="en">Abu Hurayrah (may Allah be pleased with him) reported: The Messenger of Allah ﷺ said: “No servant says ‘Lā ḥawla wa lā quwwata illā billāh’ except that it becomes a remedy for ninety-nine ailments, the least of which is anxiety.”</p><p class="src">Al-Mustadrak ‘ala al-Sahihayn, al-Hakim</p></div>
+    </article>
+    <article class="pair">
+      <div><p class="hadith" lang="ar">عن قيس بن سعد بن عبادة رضي الله عنه أن النبي ﷺ قال: «ألا أدلّكم على باب من أبواب الجنة؟» قالوا: بلى. قال: «لا حول ولا قوة إلا بالله»</p><p class="src">رواه الترمذي</p></div>
+      <div lang="en" dir="ltr"><p class="en">Qais ibn Sa‘d ibn ‘Ubadah (may Allah be pleased with him) reported: The Prophet ﷺ said: “Shall I not guide you to one of the gates of Paradise?” They said: “Yes.” He said: “Lā ḥawla wa lā quwwata illā billāh.”</p><p class="src">Sunan al-Tirmidhi 3581</p></div>
+    </article>
+    <article class="pair">
+      <div><p class="hadith" lang="ar">عن أنس بن مالك رضي الله عنه أن النبي ﷺ قال: «من قال لا حول ولا قوة إلا بالله كانت له دواءً من تسعة وتسعين داءً»</p><p class="src">رواه ابن أبي الدنيا في الفرج بعد الشدة</p></div>
+      <div lang="en" dir="ltr"><p class="en">Anas ibn Malik (may Allah be pleased with him) reported: The Prophet ﷺ said: “Whoever says ‘Lā ḥawla wa lā quwwata illā billāh,’ it becomes a remedy for ninety-nine ailments.”</p><p class="src">Al-Faraj ba‘d al-Shiddah, Ibn Abi al-Dunya</p></div>
+    </article>
+    <article class="pair">
+      <div><p class="hadith" lang="ar">عن أبي ذر رضي الله عنه أن النبي ﷺ قال: «يا أبا ذر، ألا أدلّك على كنز من كنوز الجنة؟» قال: بلى يا رسول الله. قال: «لا حول ولا قوة إلا بالله، لا ملجأ ولا منجا من الله إلا إليه»</p><p class="src">رواه النسائي في عمل اليوم والليلة</p></div>
+      <div lang="en" dir="ltr"><p class="en">Abu Dharr (may Allah be pleased with him) reported: The Prophet ﷺ said: “O Abu Dharr, shall I not guide you to a treasure from the treasures of Paradise?” He said: “Yes, O Messenger of Allah.” He said: “Lā ḥawla wa lā quwwata illā billāh, lā malja’a wa lā manjā min Allāhi illā ilayh.”</p><p class="src">‘Amal al-Yawm wa al-Laylah 598, al-Nasa’i</p></div>
+    </article>
+    <article class="pair">
+      <div><p class="hadith" lang="ar">من أذكار الصباح والمساء: «لا حول ولا قوة إلا بالله العلي العظيم»، وهي من الباقيات الصالحات التي ذكرها الله تعالى في قوله: ﴿وَالْبَاقِيَاتُ الصَّالِحَاتُ خَيْرٌ عِندَ رَبِّكَ ثَوَابًا وَخَيْرٌ أَمَلًا﴾</p><p class="src">سورة الكهف، الآية 46</p></div>
+      <div lang="en" dir="ltr"><p class="en">Among the morning and evening remembrances: “Lā ḥawla wa lā quwwata illā billāhil-‘Aliyyil-‘Aẓīm”, one of the “enduring good deeds” (al-bāqiyāt al-ṣāliḥāt) that Allah mentioned: “And the enduring good deeds are better to your Lord for reward and better for hope.” (Quran 18:46)</p><p class="src">Surah al-Kahf 18:46</p></div>
+    </article>
+  </div></section>
 
-    <div class="hadith-card">
-        <div class="hadith-ar">عن أبي هريرة رضي الله عنه قال: قال رسول الله ﷺ: «ما قال عبد: لا حول ولا قوة إلا بالله إلا كان دواءً من تسعة وتسعين داء، أيسرها الهمّ»</div>
-        <div class="hadith-en">Abu Hurayrah (may Allah be pleased with him) reported: The Messenger of Allah ﷺ said: "No servant says 'Lā ḥawla wa lā quwwata illā billāh' except that it becomes a remedy for ninety-nine ailments, the least of which is anxiety."</div>
-        <div class="hadith-source"><span>رواه الحاكم</span><span class="en-src">Al-Mustadrak 'ala al-Sahihayn</span></div>
-    </div>
+  <section class="part" id="virtues"><div class="wrap">
+    <div class="pair heads"><h2>فضائلها</h2><p lang="en" dir="ltr">Its virtues</p></div>
+    <article class="pair">
+      <div><h3>كنز من كنوز الجنة</h3><p>هكذا وصفها النبي ﷺ، وفي الوصف ما يدل على عظم أجرها عند الله.</p></div>
+      <div lang="en" dir="ltr"><h3>A treasure of Paradise</h3><p class="en">So the Prophet ﷺ described it, which shows how great its reward is with Allah.</p></div>
+    </article>
+    <article class="pair">
+      <div><h3>باب من أبواب الجنة</h3><p>أخبر النبي ﷺ أنها باب من أبواب الجنة، فمن أكثر منها فتحت له أبواب الخير.</p></div>
+      <div lang="en" dir="ltr"><h3>A gate of Paradise</h3><p class="en">The Prophet ﷺ called it one of the gates of Paradise. Whoever says it often finds the doors of good opened.</p></div>
+    </article>
+    <article class="pair">
+      <div><h3>دواء من تسعة وتسعين داء</h3><p>أيسرها الهم كما في الأثر، فهي راحة للقلب من هموم الدنيا.</p></div>
+      <div lang="en" dir="ltr"><h3>A remedy for ninety-nine ailments</h3><p class="en">The least of them is worry, as the narration says. It rests the heart from the cares of this world.</p></div>
+    </article>
+    <article class="pair">
+      <div><h3>تفويض الأمر إلى الله</h3><p>فيها إقرار بأن كل شيء بيد الله، وأن العبد لا يملك لنفسه نفعا ولا ضرا إلا بإذنه.</p></div>
+      <div lang="en" dir="ltr"><h3>Leaving the matter to Allah</h3><p class="en">It admits that everything is in the hand of Allah, and that no one can help or harm himself without His leave.</p></div>
+    </article>
+    <article class="pair">
+      <div><h3>من الباقيات الصالحات</h3><p>هي من الأعمال التي تبقى لصاحبها في الدنيا والآخرة، ولا تفنى بفناء الدنيا.</p></div>
+      <div lang="en" dir="ltr"><h3>One of the enduring good deeds</h3><p class="en">It stays with the one who says it in this world and the next, and does not pass away with this one.</p></div>
+    </article>
+    <article class="pair">
+      <div><h3>الاستعانة بالله عند الشدائد</h3><p>يقولها المسلم عند المصيبة والضيق، فيطلب بها العون والفرج من الله تعالى.</p></div>
+      <div lang="en" dir="ltr"><h3>Seeking help in hardship</h3><p class="en">A Muslim says it in misfortune and distress, asking Allah for help and relief.</p></div>
+    </article>
+    <article class="pair">
+      <div><h3>طرد الشيطان</h3><p>تطرد الشيطان وتحفظ المسلم من وساوسه.</p></div>
+      <div lang="en" dir="ltr"><h3>Driving Satan away</h3><p class="en">It repels Satan and guards the Muslim from his whispers.</p></div>
+    </article>
+    <article class="pair">
+      <div><h3>السكينة والطمأنينة</h3><p>تنزل على القلب السكينة، ولا سيما في القلق والخوف والحزن.</p></div>
+      <div lang="en" dir="ltr"><h3>Calm of heart</h3><p class="en">It brings calm to the heart, above all in worry, fear and sadness.</p></div>
+    </article>
+  </div></section>
 
-    <div class="hadith-card">
-        <div class="hadith-ar">عن قيس بن سعد بن عبادة رضي الله عنه أن النبي ﷺ قال: «ألا أدلّكم على باب من أبواب الجنة؟» قالوا: بلى. قال: «لا حول ولا قوة إلا بالله»</div>
-        <div class="hadith-en">Qais ibn Sa'd ibn 'Ubadah (may Allah be pleased with him) reported: The Prophet ﷺ said: "Shall I not guide you to one of the gates of Paradise?" They said: "Yes." He said: "Lā ḥawla wa lā quwwata illā billāh."</div>
-        <div class="hadith-source"><span>رواه الترمذي</span><span class="en-src">Sunan al-Tirmidhi 3581</span></div>
-    </div>
+  <section class="part" id="when"><div class="wrap">
+    <div class="pair heads"><h2>متى تقال</h2><p lang="en" dir="ltr">When to say it</p></div>
+    <ul>
+      <li class="pair"><span>عند سماع حيّ على الصلاة وحيّ على الفلاح في الأذان</span><span class="en" lang="en" dir="ltr">On hearing “Ḥayya ‘ala al-ṣalāh” and “Ḥayya ‘ala al-falāḥ” in the call to prayer</span></li>
+      <li class="pair"><span>عند المصائب والشدائد</span><span class="en" lang="en" dir="ltr">In misfortune and hardship</span></li>
+      <li class="pair"><span>عند الهم والغم والحزن</span><span class="en" lang="en" dir="ltr">In worry, grief and sadness</span></li>
+      <li class="pair"><span>في أذكار الصباح والمساء</span><span class="en" lang="en" dir="ltr">In the remembrances of the morning and the evening</span></li>
+      <li class="pair"><span>عند الخروج من المنزل</span><span class="en" lang="en" dir="ltr">On leaving the house</span></li>
+      <li class="pair"><span>عند رؤية ما يكره أو سماع ما يغضب</span><span class="en" lang="en" dir="ltr">On seeing something disliked, or hearing something that angers</span></li>
+      <li class="pair"><span>عند العجز عن أمر أو مواجهة صعوبة</span><span class="en" lang="en" dir="ltr">When a task is beyond one’s strength</span></li>
+      <li class="pair"><span>عند التعرض للظلم</span><span class="en" lang="en" dir="ltr">When wronged</span></li>
+      <li class="pair"><span>عند تغير الأحوال</span><span class="en" lang="en" dir="ltr">When circumstances change</span></li>
+      <li class="pair"><span>في كل وقت، ذكرا لله وتقربا إليه</span><span class="en" lang="en" dir="ltr">At any time, in remembrance of Allah and to draw closer to Him</span></li>
+    </ul>
+  </div></section>
+</main>
 
-    <div class="hadith-card">
-        <div class="hadith-ar">عن أنس بن مالك رضي الله عنه أن النبي ﷺ قال: «من قال لا حول ولا قوة إلا بالله كانت له دواءً من تسعة وتسعين داءً»</div>
-        <div class="hadith-en">Anas ibn Malik (may Allah be pleased with him) reported: The Prophet ﷺ said: "Whoever says 'Lā ḥawla wa lā quwwata illā billāh,' it becomes a remedy for ninety-nine ailments."</div>
-        <div class="hadith-source"><span>رواه ابن أبي الدنيا</span><span class="en-src">Ibn Abi al-Dunya, al-Faraj ba'd al-Shiddah</span></div>
-    </div>
-
-    <div class="hadith-card">
-        <div class="hadith-ar">عن أبي ذر رضي الله عنه أن النبي ﷺ قال: «يا أبا ذر، ألا أدلّك على كنز من كنوز الجنة؟» قال: بلى يا رسول الله. قال: «لا حول ولا قوة إلا بالله، لا ملجأ ولا منجا من الله إلا إليه»</div>
-        <div class="hadith-en">Abu Dharr (may Allah be pleased with him) reported: The Prophet ﷺ said: "O Abu Dharr, shall I not guide you to a treasure from the treasures of Paradise?" He said: "Yes, O Messenger of Allah." He said: "Lā ḥawla wa lā quwwata illā billāh, lā malja'a wa lā manjā min Allāhi illā ilayh."</div>
-        <div class="hadith-source"><span>رواه النسائي</span><span class="en-src">Sunan al-Nasa'i, 'Amal al-Yawm wa al-Laylah 598</span></div>
-    </div>
-
-    <div class="hadith-card">
-        <div class="hadith-ar">من أذكار الصباح والمساء: «لا حول ولا قوة إلا بالله العلي العظيم» — وهي من الباقيات الصالحات التي ذكرها الله تعالى في قوله: ﴿وَالْبَاقِيَاتُ الصَّالِحَاتُ خَيْرٌ عِندَ رَبِّكَ ثَوَابًا وَخَيْرٌ أَمَلًا﴾</div>
-        <div class="hadith-en">Among the morning and evening remembrances: "Lā ḥawla wa lā quwwata illā billāhil-'Aliyyil-'Aẓīm" — It is from the "enduring good deeds" (al-bāqiyāt al-ṣāliḥāt) that Allah mentioned: "And the enduring good deeds are better to your Lord for reward and better for hope." (Quran 18:46)</div>
-        <div class="hadith-source"><span>سورة الكهف: ٤٦</span><span class="en-src">Surah al-Kahf 18:46</span></div>
-    </div>
-</div>
-
-<!-- ═══ VIRTUES ═══ -->
-<div class="section" id="sec-virtues">
-    <div class="section-header">
-        <h2>فضائل الحوقلة</h2>
-        <p>Virtues and Benefits</p>
-    </div>
-
-    <div class="virtue"><div class="virtue-num">١</div><div class="virtue-text"><h4>كنز من كنوز الجنة</h4><p>وصفها رسول الله ﷺ بأنها كنز من كنوز الجنة، مما يدل على عظم أجرها وثوابها عند الله.</p><div class="en">The Prophet ﷺ described it as a treasure from the treasures of Paradise, indicating the immense reward it carries with Allah.</div></div></div>
-
-    <div class="virtue"><div class="virtue-num">٢</div><div class="virtue-text"><h4>باب من أبواب الجنة</h4><p>هي باب من أبواب الجنة كما أخبر النبي ﷺ، فمن أكثر منها فُتحت له أبواب الخير.</p><div class="en">It is a gate from the gates of Paradise as the Prophet ﷺ informed, and whoever says it abundantly, the doors of goodness are opened for them.</div></div></div>
-
-    <div class="virtue"><div class="virtue-num">٣</div><div class="virtue-text"><h4>دواء من تسعة وتسعين داء</h4><p>أيسرها الهمّ والغمّ. فهي شفاء للنفس والقلب، وراحة من ثقل الدنيا وهمومها.</p><div class="en">A remedy for ninety-nine ailments, the least of which is anxiety and grief. It is a healing for the soul and heart, and relief from the burdens and worries of this world.</div></div></div>
-
-    <div class="virtue"><div class="virtue-num">٤</div><div class="virtue-text"><h4>التفويض الكامل لله تعالى</h4><p>تعبير عن الإيمان بأن كل شيء بيد الله، وأن العبد لا يملك لنفسه نفعاً ولا ضراً إلا بإذن الله.</p><div class="en">An expression of faith that everything is in Allah's hands, and that the servant possesses no benefit nor harm for himself except by Allah's permission.</div></div></div>
-
-    <div class="virtue"><div class="virtue-num">٥</div><div class="virtue-text"><h4>من الباقيات الصالحات</h4><p>هي من الأعمال الباقية التي تنفع صاحبها في الدنيا والآخرة ولا تفنى بفناء الدنيا.</p><div class="en">It is among the enduring good deeds that benefit the doer in this world and the hereafter, and do not perish with the passing of this world.</div></div></div>
-
-    <div class="virtue"><div class="virtue-num">٦</div><div class="virtue-text"><h4>الاستعانة بالله عند الشدائد</h4><p>يقولها المسلم عند كل مصيبة وشدة وضيق، فتكون له عوناً وسنداً وفرجاً من الله تعالى.</p><div class="en">The Muslim says it at every hardship, difficulty, and distress, and it becomes a support, aid, and relief from Allah Most High.</div></div></div>
-
-    <div class="virtue"><div class="virtue-num">٧</div><div class="virtue-text"><h4>طرد الشيطان</h4><p>من فوائد الحوقلة أنها تطرد الشيطان وتحصّن المسلم من الوساوس والأفكار السلبية.</p><div class="en">Among the benefits of Hawqala is that it repels Satan and fortifies the Muslim against whispers and negative thoughts.</div></div></div>
-
-    <div class="virtue"><div class="virtue-num">٨</div><div class="virtue-text"><h4>السكينة والطمأنينة</h4><p>تُنزل على القلب سكينة وطمأنينة وراحة، خاصة في أوقات القلق والخوف والحزن.</p><div class="en">It brings tranquility, peace, and comfort to the heart, especially in times of anxiety, fear, and sadness.</div></div></div>
-</div>
-
-<!-- ═══ OCCASIONS ═══ -->
-<div class="section" id="sec-occasions">
-    <div class="section-header">
-        <h2>مواطن الحوقلة</h2>
-        <p>When to Say Hawqala</p>
-    </div>
-
-    <div class="occasion"><div class="occasion-ar">عند سماع حيّ على الصلاة وحيّ على الفلاح في الأذان</div><div class="occasion-en">Upon hearing "Ḥayya 'ala al-ṣalāh" and "Ḥayya 'ala al-falāḥ" in the call to prayer (Adhan)</div></div>
-    <div class="occasion"><div class="occasion-ar">عند المصائب والابتلاءات والشدائد</div><div class="occasion-en">At times of calamities, trials, and hardships</div></div>
-    <div class="occasion"><div class="occasion-ar">عند الهمّ والغمّ والحزن والقلق</div><div class="occasion-en">During moments of worry, grief, sadness, and anxiety</div></div>
-    <div class="occasion"><div class="occasion-ar">في أذكار الصباح والمساء</div><div class="occasion-en">In the morning and evening remembrances (adhkār)</div></div>
-    <div class="occasion"><div class="occasion-ar">عند الخروج من المنزل</div><div class="occasion-en">When leaving the house</div></div>
-    <div class="occasion"><div class="occasion-ar">عند رؤية ما يكره أو سماع ما يُغضب</div><div class="occasion-en">Upon seeing something disliked or hearing something that causes anger</div></div>
-    <div class="occasion"><div class="occasion-ar">عند العجز عن القيام بأمر أو مواجهة صعوبة</div><div class="occasion-en">When unable to accomplish a task or facing difficulty</div></div>
-    <div class="occasion"><div class="occasion-ar">عند التعرّض للظلم أو الاعتداء</div><div class="occasion-en">When subjected to injustice or aggression</div></div>
-    <div class="occasion"><div class="occasion-ar">عند تقلّب الأحوال وتغيّر الأوضاع</div><div class="occasion-en">When circumstances change and situations shift</div></div>
-    <div class="occasion"><div class="occasion-ar">في كل وقت وحين لذكر الله والتقرّب إليه</div><div class="occasion-en">At all times for the remembrance of Allah and drawing closer to Him</div></div>
-</div>
-
-<!-- ═══ TASBEEH ═══ -->
-<div class="section" id="sec-tasbeeh">
-    <div class="tasbeeh-wrap">
-        <div class="tasbeeh-phrase glow-text">لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ</div>
-        <div class="tasbeeh-counter" id="counter">0</div>
-        <div class="tasbeeh-target">Target: <span id="target-display">33</span></div>
-        <button class="tasbeeh-btn" id="tasbeeh-btn" onclick="increment()">اضغط<br>للتسبيح</button>
-        <div class="tasbeeh-actions">
-            <button class="tasbeeh-act" onclick="resetCounter()">إعادة</button>
-            <button class="tasbeeh-act" onclick="cycleTarget()">الهدف: <span id="target-btn">33</span></button>
-        </div>
-        <div class="tasbeeh-total">الإجمالي الكلي: <span id="grand-total">0</span></div>
-    </div>
-</div>
-
-<!-- ═══ NAV ═══ -->
-<div class="nav">
-    <div class="nav-item active" onclick="showSec('home',this)"><span class="nav-icon">🏠</span><span class="nav-label">الرئيسية</span></div>
-    <div class="nav-item" onclick="showSec('hadith',this)"><span class="nav-icon">📖</span><span class="nav-label">الأحاديث</span></div>
-    <div class="nav-item" onclick="showSec('virtues',this)"><span class="nav-icon">✨</span><span class="nav-label">الفضائل</span></div>
-    <div class="nav-item" onclick="showSec('occasions',this)"><span class="nav-icon">🕌</span><span class="nav-label">المواطن</span></div>
-    <div class="nav-item" onclick="showSec('tasbeeh',this)"><span class="nav-icon">🤲</span><span class="nav-label">التسبيح</span></div>
-</div>
+<footer class="foot">
+  <div class="wrap">
+    <span>إعداد علي العنزي</span>
+    <a href="https://github.com/SiteQ8/Hawqala/issues/new?template=hadith_correction.md">صحح نصا أو مصدرا</a>
+  </div>
+</footer>
 
 <script>
-function showSec(id, el) {
-    document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
-    document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
-    document.getElementById('sec-' + id).classList.add('active');
-    el.classList.add('active');
-    window.scrollTo({top: 0, behavior: 'smooth'});
-}
-
-// Tasbeeh
+const $ = id => document.getElementById(id);
 let count = 0;
-let grandTotal = 0;
-let targets = [33, 100, 500, 1000];
-let targetIdx = 0;
+let total = 0;
+let target = 33;
+
+function show() {
+    $('counter').textContent = count;
+    $('grand-total').textContent = total;
+    $('ring').style.strokeDashoffset = 100 - 100 * Math.min(1, count / target);
+    $('ring').style.opacity = count ? 1 : 0;
+    $('reached').textContent = count >= target ? 'بلغت ' + target : '';
+}
 
 function increment() {
     count++;
-    grandTotal++;
-    const el = document.getElementById('counter');
-    el.textContent = count;
-    el.classList.add('pulse');
-    setTimeout(() => el.classList.remove('pulse'), 100);
-    document.getElementById('grand-total').textContent = grandTotal;
-
-    // Vibrate on mobile
-    if (navigator.vibrate) navigator.vibrate(20);
-
-    // Target reached
-    if (count === targets[targetIdx]) {
-        if (navigator.vibrate) navigator.vibrate([100, 50, 100]);
-    }
+    total++;
+    if (navigator.vibrate) navigator.vibrate(count === target ? [100, 50, 100] : 20);
+    show();
 }
 
-function resetCounter() {
-    count = 0;
-    document.getElementById('counter').textContent = '0';
-}
-
-function cycleTarget() {
-    targetIdx = (targetIdx + 1) % targets.length;
-    document.getElementById('target-display').textContent = targets[targetIdx];
-    document.getElementById('target-btn').textContent = targets[targetIdx];
-}
+$('tasbeeh-btn').addEventListener('click', increment);
+$('reset-btn').addEventListener('click', () => { count = 0; show(); });
+$('targets').addEventListener('click', e => {
+    const b = e.target.closest('[data-target]');
+    if (!b) return;
+    target = +b.dataset.target;
+    document.querySelectorAll('#targets button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    show();
+});
+show();
 </script>
+<!-- guide -->
+<dialog class="sq sq-notice" id="sq-notice" aria-labelledby="sq-nh" aria-describedby="sq-np">
+  <div class="sq-in">
+    <img src="about/mark.svg" width="52" height="52" alt="">
+    <h2 id="sq-nh"><span data-l="ar" lang="ar" dir="rtl">تنويه</span><span data-l="en" lang="en" dir="ltr">Disclaimer</span></h2>
+    <p id="sq-np"><span data-l="ar" lang="ar" dir="rtl">هذه الصفحة عمل مستقل لعلي العنزي ولا تمثل جهة رسمية، وتحت كل حديث الكتاب الذي نقل عنه ولا تذكر الصفحة درجته، أما الحكم على الأحاديث والأحكام الشرعية فيسأل عنها أهل العلم.</span><span data-l="en" lang="en" dir="ltr">This page is independent work by Ali AlEnezi and speaks for no official body. Each narration carries the book it is taken from, and the page does not state its grade. For the standing of a hadith, and for religious rulings, ask a scholar.</span></p>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-enter autofocus><span data-l="ar" lang="ar" dir="rtl">ابدأ الاستخدام</span><span data-l="en" lang="en" dir="ltr">Continue</span></button>
+      <button type="button" class="sq-text" data-tour><span data-l="ar" lang="ar" dir="rtl">جولة في الأداة</span><span data-l="en" lang="en" dir="ltr">Take the tour</span></button>
+      <button type="button" class="sq-text" data-sq-lang><span data-l="ar" lang="ar" dir="rtl">English</span><span data-l="en" lang="en" dir="ltr">العربية</span></button>
+    </div>
+  </div>
+</dialog>
+<dialog class="sq sq-tour" id="sq-tour" aria-label="جولة في الأداة | A tour of the tool">
+  <div class="sq-ring" aria-hidden="true"></div>
+  <div class="sq-card">
+    <p class="sq-n"></p>
+    <div aria-live="polite">
+      <div class="sq-step" data-at="#phrase" hidden><h2><span data-l="ar" lang="ar" dir="rtl">العبارة ومعناها</span><span data-l="en" lang="en" dir="ltr">The phrase and its meaning</span></h2><p><span data-l="ar" lang="ar" dir="rtl">نصها كما تقال، وتحته معناها بالإنجليزية ولفظها بحروف لاتينية.</span><span data-l="en" lang="en" dir="ltr">The words as they are said, with their meaning in English and their sound in Latin letters.</span></p></div>
+      <div class="sq-step" data-at="#tasbeeh-btn" hidden><h2><span data-l="ar" lang="ar" dir="rtl">العداد</span><span data-l="en" lang="en" dir="ltr">The counter</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اضغط مع كل مرة، فتكتمل الدائرة حين تبلغ هدفك.</span><span data-l="en" lang="en" dir="ltr">Press once each time. The ring closes when you reach your target.</span></p></div>
+      <div class="sq-step" data-at="#targets" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الهدف</span><span data-l="en" lang="en" dir="ltr">The target</span></h2><p><span data-l="ar" lang="ar" dir="rtl">اختر العدد الذي تريد أن تبلغه.</span><span data-l="en" lang="en" dir="ltr">Choose the number you want to reach.</span></p></div>
+      <div class="sq-step" data-at="#hadith .pair:nth-child(2)" hidden><h2><span data-l="ar" lang="ar" dir="rtl">ما ورد فيها</span><span data-l="en" lang="en" dir="ltr">The narrations</span></h2><p><span data-l="ar" lang="ar" dir="rtl">كل حديث بالعربية وترجمته أمامه، وتحته الكتاب الذي نقل عنه.</span><span data-l="en" lang="en" dir="ltr">Each narration in Arabic with its translation beside it, and the book it comes from.</span></p></div>
+      <div class="sq-step" data-at="#when .wrap" hidden><h2><span data-l="ar" lang="ar" dir="rtl">متى تقال</span><span data-l="en" lang="en" dir="ltr">When to say it</span></h2><p><span data-l="ar" lang="ar" dir="rtl">عشرة مواطن تقال فيها، من سماع الأذان إلى الخروج من المنزل.</span><span data-l="en" lang="en" dir="ltr">Ten occasions for it, from hearing the call to prayer to leaving the house.</span></p></div>
+    </div>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-next><span class="more"><span data-l="ar" lang="ar" dir="rtl">التالي</span><span data-l="en" lang="en" dir="ltr">Next</span></span><span class="last"><span data-l="ar" lang="ar" dir="rtl">إنهاء</span><span data-l="en" lang="en" dir="ltr">Done</span></span></button>
+      <button type="button" class="sq-text" data-back><span data-l="ar" lang="ar" dir="rtl">السابق</span><span data-l="en" lang="en" dir="ltr">Back</span></button>
+      <button type="button" class="sq-text" data-end><span data-l="ar" lang="ar" dir="rtl">إنهاء الجولة</span><span data-l="en" lang="en" dir="ltr">End the tour</span></button>
+    </div>
+  </div>
+</dialog>
+<script src="about/guide.js" data-key="hawqala-notice" defer></script>
+<!-- /guide -->
 </body>
 </html>
