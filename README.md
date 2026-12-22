@@ -1,119 +1,77 @@
-<div align="center">
+<!-- logo -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/about/logo-dark.svg">
+    <img src="docs/about/logo.svg" height="84" alt="Hawqala">
+  </picture>
+</p>
+<!-- /logo -->
 
 # الحوقلة | Hawqala
 
-### لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ
+<p align="center">لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ</p>
 
-**There is no power nor strength except with Allah**
+<p align="center">There is no power nor strength except with Allah</p>
 
-[![Live](https://img.shields.io/badge/Live-App-c9a84c?style=flat-square)](https://siteq8.github.io/Hawqala)
-[![License](https://img.shields.io/badge/License-MIT-c9a84c?style=flat-square)](LICENSE)
-[![Mobile](https://img.shields.io/badge/Mobile-Compatible-c9a84c?style=flat-square)]()
-[![Bilingual](https://img.shields.io/badge/AR%20%7C%20EN-Bilingual-c9a84c?style=flat-square)]()
+A page about this phrase in Arabic and English, side by side: what it means, what has been narrated about it, its virtues and when to say it, with a counter for repeating it. It is online at [siteq8.github.io/Hawqala](https://siteq8.github.io/Hawqala/).
 
-</div>
+![The phrase, its meaning and the counter](docs/about/shot-ar.webp)
 
----
+## What is in it
 
-## About | عن التطبيق
+| Part | Content |
+|------|---------|
+| المعنى | The meaning of the phrase and of its two words, ḥawl and quwwa |
+| الأحاديث | Five hadiths and one verse, each with its translation and the book it is taken from |
+| الفضائل | Eight virtues |
+| متى تقال | Ten occasions for saying it |
+| العداد | A counter with a target of 33, 100, 500 or 1,000. The phone vibrates with each press where the browser allows it, and for longer at the target. The count is not kept after the page is closed. |
 
-**الحوقلة** هي اختصار لعبارة «لا حول ولا قوة إلا بالله العلي العظيم»، وقد وصفها النبي ﷺ بأنها **كنز من كنوز الجنة** وباب من أبوابها. هي كلمة استسلام وتفويض كامل لله تعالى، يُقرّ بها العبد أنه لا حول له ولا قوة على تغيير حاله أو القيام بأموره إلا بمعونة الله وتوفيقه.
+## The narrations and where they come from
 
-**Hawqala** is the abbreviated form of "Lā ḥawla wa lā quwwata illā billāhil-ʿAliyyil-ʿAẓīm." The Prophet ﷺ described it as **a treasure from the treasures of Paradise** and one of its gates. It is a declaration of complete surrender to Allah, acknowledging that one possesses no ability to change any condition or accomplish anything except through Allah's aid and guidance.
+| Text | Source given on the page |
+|------|--------------------------|
+| كنز من كنوز الجنة | Sahih al-Bukhari 4205, Sahih Muslim 2704 |
+| دواء من تسعة وتسعين داء، أيسرها الهم | Al-Mustadrak, al-Hakim |
+| باب من أبواب الجنة | Sunan al-Tirmidhi 3581 |
+| دواء من تسعة وتسعين داء | Al-Faraj ba'd al-Shiddah, Ibn Abi al-Dunya |
+| لا ملجأ ولا منجا من الله إلا إليه | 'Amal al-Yawm wa al-Laylah 598, al-Nasa'i |
+| الباقيات الصالحات | Surah al-Kahf 18:46 |
 
----
+The page names the source of each narration and does not state its grade. For that, and for religious rulings, ask a scholar. To correct a text or a source, use the [correction form](https://github.com/SiteQ8/Hawqala/issues/new?template=hadith_correction.md).
 
-## Features | المميزات
+## Run it
 
-| Feature | Description |
-|---------|-------------|
-| **Meaning** | Detailed explanation of Hawqala in Arabic and English |
-| **Hadith** | 6 authentic hadith and Quranic references with full sources |
-| **Virtues** | 8 spiritual benefits with bilingual descriptions |
-| **Occasions** | 10 specific times and situations to say Hawqala |
-| **Tasbeeh Counter** | Digital dhikr counter with targets (33, 100, 500, 1000) |
-| **Mobile-First** | Designed for phones: touch-optimized tasbeeh button |
-| **Bilingual** | Full Arabic and English content throughout |
-| **Offline** | Works without internet after first load |
-| **PWA-Ready** | Add to home screen for native app experience |
-
----
-
-## Hadith References | المراجع
-
-| Hadith | Source | Key Teaching |
-|--------|--------|-------------|
-| كنز من كنوز الجنة | Bukhari 4205, Muslim 2704 | A treasure from Paradise |
-| دواء من تسعة وتسعين داء | Al-Mustadrak | Remedy for 99 ailments |
-| باب من أبواب الجنة | Tirmidhi 3581 | A gate of Paradise |
-| دواء أيسرها الهمّ | Ibn Abi al-Dunya | Least ailment cured is anxiety |
-| لا ملجأ ولا منجا من الله إلا إليه | Nasa'i 598 | No refuge except with Allah |
-| الباقيات الصالحات | Quran 18:46 | Enduring good deeds |
-
----
-
-## Virtues | الفضائل
-
-1. **كنز من كنوز الجنة**: A treasure from the treasures of Paradise
-2. **باب من أبواب الجنة**: A gate from the gates of Paradise
-3. **دواء من 99 داء**: A remedy for ninety-nine ailments
-4. **التفويض الكامل لله**: Complete reliance upon Allah
-5. **من الباقيات الصالحات**: Among the enduring good deeds
-6. **الاستعانة بالله**: Seeking Allah's help in hardship
-7. **طرد الشيطان**: Repelling Satan and negative thoughts
-8. **السكينة والطمأنينة**: Bringing tranquility to the heart
-
----
-
-## When to Say It | مواطن الحوقلة
-
-- Upon hearing "Ḥayya 'ala al-ṣalāh" in the Adhan
-- At times of calamities and hardships
-- During worry, grief, and anxiety
-- In morning and evening adhkār
-- When leaving the house
-- When facing something disliked
-- When unable to accomplish a task
-- When subjected to injustice
-- When circumstances change
-- At all times for dhikr
-
----
-
-## Usage | الاستخدام
-
-Visit: **[https://siteq8.github.io/Hawqala](https://siteq8.github.io/Hawqala)**
-
-Or run locally:
+One file of HTML, CSS and JavaScript with no build step. It loads its Arabic and English typefaces from Google Fonts.
 
 ```bash
 git clone https://github.com/SiteQ8/Hawqala.git
 cd Hawqala
-open docs/index.html
+python3 -m http.server 8000 --directory docs
 ```
 
----
+Then open `http://localhost:8000`.
 
-## Design | التصميم
+<p align="center">لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ</p>
 
-- Islamic manuscript aesthetic with deep midnight blue and gold
-- Amiri Quran font for Arabic calligraphy
-- Crimson Pro for English serif text
-- Islamic geometric pattern overlay
-- Golden glow animations
-- Touch-optimized tasbeeh with haptic feedback
-- Bottom navigation bar (mobile pattern)
-- RTL-first layout with bilingual support
+<!-- about -->
+## About
 
----
+Hawqala is a page about the phrase “La hawla wa la quwwata illa billah”, in Arabic and English. It gives its meaning, what has been narrated about it and when to say it, with a counter for repeating it. It is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. It can be read in two languages at home or in a class, then used on the phone to count to 33, 100, 500 or 1,000.
 
-## License | الرخصة
+<div dir="rtl">
 
-MIT License, see [LICENSE](LICENSE).
+## عن الأداة
 
----
+الحوقلة صفحة عن قول «لا حول ولا قوة إلا بالله» بالعربية والإنجليزية، فيها معناه وما ورد فيه ومتى يقال، ومعها عداد للتسبيح.
 
-<div align="center">
-  <sub>لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ</sub><br>
-  <sub>Built by <a href="https://github.com/SiteQ8">@SiteQ8</a>, Ali AlEnezi</sub>
+أعدها [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت.
+
+تصلح للقراءة بلغتين في بيت أو فصل، ثم للعد على الهاتف حتى 33 أو 100 أو 500 أو 1000.
+
 </div>
+<!-- /about -->
+
+## License
+
+The code is under the [MIT License](LICENSE).
