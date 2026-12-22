@@ -57,17 +57,17 @@ Then open `http://localhost:8000`.
 <!-- about -->
 ## About
 
-Hawqala is a page about the phrase “La hawla wa la quwwata illa billah”, in Arabic and English. It gives its meaning, what has been narrated about it and when to say it, with a counter for repeating it. It is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. It can be read in two languages at home or in a class, then used on the phone to count to 33, 100, 500 or 1,000.
+Hawqala is a page about the phrase “La hawla wa la quwwata illa billah”, in Arabic and English. It gives its meaning, what has been narrated about it and when to say it, with a counter for repeating it. It is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. The page can be read in two languages at home or in a class, then used on the phone to count to 33, 100, 500 or 1,000.
 
 <div dir="rtl">
 
 ## عن الأداة
 
-الحوقلة صفحة عن قول «لا حول ولا قوة إلا بالله» بالعربية والإنجليزية، فيها معناه وما ورد فيه ومتى يقال، ومعها عداد للتسبيح.
+الحوقلة صفحة عن قول «لا حول ولا قوة إلا بالله» بالعربية والإنجليزية، فيها معناه وما ورد فيه ومتى يقال وعداد للذكر.
 
-أعدها [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت.
+الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت.
 
-تصلح للقراءة بلغتين في بيت أو فصل، ثم للعد على الهاتف حتى 33 أو 100 أو 500 أو 1000.
+تصلح الصفحة للقراءة بلغتين في البيت أو في الفصل، ثم للعد على الهاتف حتى 33 أو 100 أو 500 أو 1000.
 
 </div>
 <!-- /about -->
