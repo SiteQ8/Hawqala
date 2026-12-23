@@ -1,21 +1,18 @@
-<!-- logo -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/about/logo-dark.svg">
-    <img src="docs/about/logo.svg" height="84" alt="Hawqala">
-  </picture>
-</p>
-<!-- /logo -->
+# <img src="docs/about/mark.svg" width="36" height="36" alt="" align="center"> Hawqala
 
-# Hawqala
+<!-- film -->
+![Ten seconds of Hawqala: the count stands at 28 and five presses take it to 33 and close the ring, then the meaning of the phrase in Arabic and English, then the first hadith about it with its book](docs/about/flow.gif)
+
+The meaning of “La hawla wa la quwwata illa billah” and when to say it, with a counter.
+
+**[Open it](https://siteq8.github.io/Hawqala/)** | [How it works](https://siteq8.github.io/Hawqala/about/en/) | [بالعربية](#بالعربية)
+<!-- /film -->
 
 <p align="center">لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ</p>
 
 <p align="center">There is no power nor strength except with Allah</p>
 
-A page about this phrase in Arabic and English, side by side: what it means, what has been narrated about it, its virtues and when to say it, with a counter for repeating it. It is online at [siteq8.github.io/Hawqala](https://siteq8.github.io/Hawqala/).
-
-![The phrase, its meaning and the counter](docs/about/shot-ar.webp)
+A page about this phrase in Arabic and English, side by side: what it means, what has been narrated about it, its virtues and when to say it, with a counter for repeating it.
 
 ## What is in it
 
@@ -42,7 +39,7 @@ The page names the source of each narration and does not state its grade. For th
 
 ## Run it
 
-One file of HTML, CSS and JavaScript with no build step. It loads its Arabic and English typefaces from Google Fonts.
+One file of HTML, CSS and JavaScript with no build step. Its typefaces are in `docs/about/fonts`, so it asks nothing of the network.
 
 ```bash
 git clone https://github.com/SiteQ8/Hawqala.git
@@ -55,19 +52,21 @@ Then open `http://localhost:8000`.
 <p align="center">لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ</p>
 
 <!-- about -->
-## About
-
-Hawqala is a page about the phrase “La hawla wa la quwwata illa billah”, in Arabic and English. It gives its meaning, what has been narrated about it and when to say it, with a counter for repeating it. It is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. The page can be read in two languages at home or in a class, then used on the phone to count to 33, 100, 500 or 1,000.
+Hawqala is the work of [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. [My other tools](https://github.3li.info/)
 
 <div dir="rtl">
 
-## عن الأداة
+## بالعربية
 
-الحوقلة صفحة عن قول «لا حول ولا قوة إلا بالله» بالعربية والإنجليزية، فيها معناه وما ورد فيه ومتى يقال وعداد للذكر.
+<!-- film-ar -->
+معنى «لا حول ولا قوة إلا بالله» ومتى تقال، مع عداد.
 
-الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت.
+**[افتحها](https://siteq8.github.io/Hawqala/)** | [شرحها](https://siteq8.github.io/Hawqala/about/)
+<!-- /film-ar -->
 
-تصلح الصفحة للقراءة بلغتين في البيت أو في الفصل، ثم للعد على الهاتف حتى 33 أو 100 أو 500 أو 1000.
+صفحة عن قول «لا حول ولا قوة إلا بالله» بالعربية والإنجليزية جنبا إلى جنب، تبدأ بالعبارة وعدادها ثم معنى كلمتيها وما ورد فيها من الأحاديث وفضائلها ومتى تقال، وتحت كل حديث الكتاب الذي نقل عنه بلا ذكر لدرجته، فاسأل أهل العلم عنها، ومن وجد خطأ في نص أو مصدر فليرسل الصواب من [صفحة التصحيح](https://github.com/SiteQ8/Hawqala/issues/new?template=hadith_correction.md).
+
+الحوقلة من عمل [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت، و[هذه بقية أدواتي](https://github.3li.info/ar/).
 
 </div>
 <!-- /about -->
